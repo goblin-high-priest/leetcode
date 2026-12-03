@@ -29,6 +29,7 @@
 | 40   | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0040_Combination_Sum_II.py) | Medium     |
 | 42   | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0042_Trapping_Rain_Water.py), [Java](https://github.com/goblin-high-priest/leetcode/blob/master/java/0042_Trapping_Rain_Water.java) | Hard       |
 | 43   | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0043_Multiply_Strings.py) | Medium     |
+| 45   | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0045_Jump_Game_II.py) | Medium     |
 | 46   | [Permutations](https://leetcode.com/problems/permutations/)  | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0046_Permutations.py) | Medium     |
 | 48   | [Rotate Image](https://leetcode.com/problems/rotate-image/)  | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0048_Rotate_Image.py) | Medium     |
 | 49   | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0049_Group_Anagrams.py) | Medium     |

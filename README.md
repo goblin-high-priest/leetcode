@@ -118,6 +118,7 @@
 | 200  | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0200_Number_of_Islands.py) | Medium     |
 | 202  | [Happy Number](https://leetcode.com/problems/happy-number/)  | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0202_Happy_Number.py) | Easy       |
 | 203  | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0203_Remove_Linked_List_Elements.py) | Easy       |
+| 205  | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0205_Isomorphic_Strings.py) | Easy       |
 | 206  | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0206_Reverse_Linked_List.py) | Medium     |
 | 207  | [Course Schedule](https://leetcode.com/problems/course-schedule/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0207_Course_Schedule.py) | Medium     |
 | 208  | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0208_Implement_Trie_(Prefix_Tree).py) | Medium     |

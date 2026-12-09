@@ -130,6 +130,7 @@
 | 215  | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0215_Kth_Largest_Element_in_an_Array.py) | Medium     |
 | 216  | [Combination Sum III](https://leetcode.com/problems/combination-sum-iii/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0216_Combination_Sum_III.py) | Medium     |
 | 217  | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0217_Contains_Duplicate.py), [Java](https://github.com/goblin-high-priest/leetcode/blob/master/java/0217_Contains_Duplicate.java) | Easy       |
+| 219  | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0219_Contains_Duplicate_II.py) | Easy       |
 | 224  | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0224_Basic_Calculator.py) | Hard       |
 | 226  | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0226_Invert_Binary_Tree.py) | Easy       |
 | 228  | [Summary Ranges](https://leetcode.com/problems/summary-ranges/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0228_Summary_Ranges.py) | Easy       |

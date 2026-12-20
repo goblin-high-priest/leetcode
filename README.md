@@ -155,6 +155,7 @@
 | 279  | [Perfect Squares](https://leetcode.com/problems/perfect-squares/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0279_Perfect_Squares.py) | Medium     |
 | 283  | [Move Zeroes](https://leetcode.com/problems/move-zeroes/)    | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0283_Move_Zeroes.py) | Easy       |
 | 286  | [Walls and Gates](https://leetcode.com/problems/walls-and-gates/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0286_Walls_and_Gates.py) | Medium     |
+| 290  | [Word Pattern](https://leetcode.com/problems/word-pattern/)  | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0290_Word_Pattern.py) | Easy       |
 | 292  | [Nim Game](https://leetcode.com/problems/nim-game/)          | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0292_Nim_Game.py) | Easy       |
 | 295  | [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0295_Find_Median_from_Data_Stream.py) | Hard       |
 | 297  | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0297_Serialize_and_Deserialize_Binary_Tree.py) | Hard       |

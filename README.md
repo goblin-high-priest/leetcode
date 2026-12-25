@@ -135,6 +135,7 @@
 | 226  | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0226_Invert_Binary_Tree.py) | Easy       |
 | 228  | [Summary Ranges](https://leetcode.com/problems/summary-ranges/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0228_Summary_Ranges.py) | Easy       |
 | 230  | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0230_Kth_Smallest_Element_in_a_BST.py) | Medium     |
+| 231  | [Power of Two](https://leetcode.com/problems/power-of-two/)  | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0231_Power_of_Two.py) | Easy       |
 | 232  | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0232_Implement_Queue_using_Stacks.py) | Easy       |
 | 234  | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0234_Palindrome_Linked_List.py) | Easy       |
 | 235  | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | [Python](https://github.com/goblin-high-priest/leetcode/blob/master/python/0235_Lowest_Common_Ancestor_of_a_Binary_Search_Tree.py) | Medium     |
